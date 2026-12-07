@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+college_event/node_modules/
+
+# Environment variables
+.env
+backend/.env
+
+# Build output
+college_event/dist/
+college_event/build/
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Lock files (optional - keep package-lock for reproducibility)
+# package-lock.json
